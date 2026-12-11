@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#091a14" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">ARCADE 01</p>
+          <h1>SNAKE</h1>
+        </div>
+        <button id="soundButton" class="icon-button" type="button" aria-label="Mute sound" title="Mute sound">
+          <svg id="soundOnIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.6 8.5H3v7h3.6L11 19V5Zm4.5 3.1a5.5 5.5 0 0 1 0 7.8m2.8-10.6a9.5 9.5 0 0 1 0 13.4" />
+          </svg>
+          <svg id="soundOffIcon" class="hidden" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.6 8.5H3v7h3.6L11 19V5Zm5 4 5 6m0-6-5 6" />
+          </svg>
+        </button>
+      </header>
+
+      <section class="scoreboard" aria-label="Game scores">
+        <div class="score-card">
+          <span>SCORE</span>
+          <strong id="score">000</strong>
+        </div>
+        <div class="score-card score-card-right">
+          <span>BEST</span>
+          <strong id="bestScore">000</strong>
+        </div>
+      </section>
+
+      <section class="board-wrap">
+        <canvas id="gameCanvas" width="600" height="600" aria-label="Snake game board"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-card">
+            <p id="overlayLabel">READY?</p>
+            <h2 id="overlayTitle">Press start</h2>
+            <button id="startButton" type="button">Start game</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="controls" aria-label="Touch controls">
+        <button class="control control-up" data-direction="up" type="button" aria-label="Move up">&#9650;</button>
+        <button class="control control-left" data-direction="left" type="button" aria-label="Move left">&#9664;</button>
+        <button class="control control-down" data-direction="down" type="button" aria-label="Move down">&#9660;</button>
+        <button class="control control-right" data-direction="right" type="button" aria-label="Move right">&#9654;</button>
+      </div>
+
+      <p class="hint"><kbd>WASD</kbd> or <kbd>Arrow keys</kbd> to move <span>&bull;</span> <kbd>Space</kbd> to pause</p>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>

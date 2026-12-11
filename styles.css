@@ -1,0 +1,211 @@
+:root {
+  color-scheme: dark;
+  --ink: #091a14;
+  --panel: #10271f;
+  --lime: #a8ff3e;
+  --cream: #edf3e6;
+  --muted: #8da397;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 20%, rgba(78, 130, 103, 0.18), transparent 34rem),
+    var(--ink);
+  color: var(--cream);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.game-shell {
+  width: min(92vw, 620px);
+  padding: 24px 0 18px;
+}
+
+.topbar, .scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.topbar { margin-bottom: 12px; }
+
+.eyebrow {
+  margin: 0 0 2px;
+  color: var(--lime);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.24em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 8vw, 48px);
+  line-height: 0.95;
+  letter-spacing: -0.07em;
+}
+
+.icon-button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(237, 243, 230, 0.12);
+  border-radius: 50%;
+  background: rgba(237, 243, 230, 0.04);
+  color: var(--cream);
+  cursor: pointer;
+}
+
+.icon-button svg {
+  width: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hidden { display: none; }
+
+.scoreboard {
+  border-top: 1px solid rgba(237, 243, 230, 0.1);
+  border-bottom: 1px solid rgba(237, 243, 230, 0.1);
+  margin-bottom: 12px;
+  padding: 9px 2px;
+}
+
+.score-card {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.score-card-right { flex-direction: row-reverse; }
+
+.score-card span {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.score-card strong {
+  color: var(--lime);
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+
+.board-wrap {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid rgba(237, 243, 230, 0.1);
+  border-radius: 4px;
+  background: var(--panel);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(9, 26, 20, 0.72);
+  backdrop-filter: blur(3px);
+  transition: opacity 160ms ease;
+}
+
+.overlay.hidden-overlay {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.overlay-card { text-align: center; }
+
+.overlay-card p {
+  margin: 0 0 6px;
+  color: var(--lime);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.22em;
+}
+
+.overlay-card h2 {
+  margin: 0 0 18px;
+  font-size: clamp(28px, 8vw, 44px);
+  letter-spacing: -0.04em;
+}
+
+.overlay-card button {
+  border: 0;
+  border-radius: 2px;
+  background: var(--lime);
+  color: var(--ink);
+  padding: 13px 22px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.controls {
+  display: none;
+  width: 170px;
+  margin: 14px auto 4px;
+  grid-template-columns: repeat(3, 54px);
+  grid-template-rows: repeat(2, 54px);
+  gap: 4px;
+}
+
+.control {
+  border: 1px solid rgba(237, 243, 230, 0.12);
+  border-radius: 8px;
+  background: rgba(237, 243, 230, 0.06);
+  color: var(--cream);
+  font-size: 16px;
+  touch-action: manipulation;
+}
+
+.control-up { grid-column: 2; grid-row: 1; }
+.control-left { grid-column: 1; grid-row: 2; }
+.control-down { grid-column: 2; grid-row: 2; }
+.control-right { grid-column: 3; grid-row: 2; }
+
+.hint {
+  margin: 10px 0 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 11px;
+}
+
+.hint span { margin: 0 6px; }
+kbd {
+  color: var(--cream);
+  font-family: inherit;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+@media (pointer: coarse), (max-width: 700px) {
+  .controls { display: grid; }
+  .hint { display: none; }
+  .game-shell { padding-top: 12px; }
+}
+
+@media (max-height: 760px) and (pointer: fine) {
+  .game-shell { width: min(78vh, 560px); }
+  .topbar { margin-bottom: 6px; }
+  h1 { font-size: 34px; }
+  .scoreboard { margin-bottom: 8px; }
+  .hint { margin-top: 6px; }
+}

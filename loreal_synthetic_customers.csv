@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,region,country,customer_segment,loyalty_tier,skin_type,preferred_category,tenure_months,purchase_count,lifetime_value_usd,last_purchase_days_ago,acquisition_channel,newsletter_opt_in,data_synthetic
+SYN-0001,Clara,Blake,synthetic0001@example.com,North America,Mexico,Value Shopper,Gold,Normal,Haircare,56,19,888.51,309,Retail Store,No,True
+SYN-0002,Zara,Martin,synthetic0002@example.com,Europe,France,Makeup Explorer,Platinum,Oily,Makeup,38,32,1445.8,25,Mobile App,No,True
+SYN-0003,Arun,Singh,synthetic0003@example.com,Europe,Spain,Makeup Explorer,Silver,Combination,Fragrance,62,14,351.76,108,Marketplace,No,True
+SYN-0004,Nora,Young,synthetic0004@example.com,Asia Pacific,Japan,Value Shopper,Gold,Oily,Makeup,12,31,1198.61,145,Mobile App,Yes,True
+SYN-0005,Avery,Khan,synthetic0005@example.com,Middle East & Africa,Egypt,Value Shopper,Gold,Normal,Fragrance,20,30,1194.73,218,Social Media,Yes,True
+SYN-0006,Elena,Singh,synthetic0006@example.com,North America,Mexico,Skincare Regular,Silver,Oily,Haircare,8,18,672.85,323,Social Media,Yes,True
+SYN-0007,Eli,Young,synthetic0007@example.com,Latin America,Colombia,Beauty Enthusiast,Gold,Normal,Sun Care,35,26,781.78,114,Social Media,Yes,True
+SYN-0008,Sofia,Bennett,synthetic0008@example.com,Asia Pacific,India,Makeup Explorer,Platinum,Dry,Skincare,52,23,1721.58,329,Mobile App,No,True
+SYN-0009,Nora,Blake,synthetic0009@example.com,Latin America,Argentina,Skincare Regular,Platinum,Dry,Haircare,15,35,1913.48,30,Brand Website,No,True
+SYN-0010,Mila,Stone,synthetic0010@example.com,North America,Mexico,Value Shopper,Silver,Normal,Haircare,2,12,488.61,181,Retail Store,No,True
+SYN-0011,Kai,Morgan,synthetic0011@example.com,Europe,Germany,Beauty Enthusiast,Platinum,Dry,Haircare,37,28,2858.9,279,Marketplace,Yes,True
+SYN-0012,Elena,Diaz,synthetic0012@example.com,Asia Pacific,Japan,Premium Seeker,Silver,Combination,Fragrance,61,11,381.24,53,Mobile App,Yes,True
+SYN-0013,Iris,Morgan,synthetic0013@example.com,Asia Pacific,Japan,Beauty Enthusiast,Gold,Combination,Fragrance,50,33,880.19,125,Mobile App,No,True
+SYN-0014,Elena,Patel,synthetic0014@example.com,North America,Mexico,Premium Seeker,Platinum,Sensitive,Makeup,11,16,1653.09,143,Mobile App,No,True
+SYN-0015,Maya,Stone,synthetic0015@example.com,Middle East & Africa,South Africa,Makeup Explorer,Gold,Oily,Makeup,69,36,1070.47,43,Brand Website,Yes,True
+SYN-0016,Theo,Young,synthetic0016@example.com,Middle East & Africa,United Arab Emirates,Beauty Enthusiast,Gold,Normal,Sun Care,51,31,1065.11,32,Marketplace,No,True
+SYN-0017,Elena,Green,synthetic0017@example.com,North America,Canada,Skincare Regular,Gold,Oily,Skincare,19,29,813.86,342,Retail Store,Yes,True
+SYN-0018,Arun,Blake,synthetic0018@example.com,Asia Pacific,South Korea,Makeup Explorer,Gold,Normal,Makeup,59,32,744.0,150,Social Media,Yes,True
+SYN-0019,Kai,Patel,synthetic0019@example.com,Asia Pacific,Singapore,Makeup Explorer,Silver,Combination,Skincare,22,8,348.96,14,Brand Website,Yes,True
+SYN-0020,Maya,Flores,synthetic0020@example.com,Middle East & Africa,Egypt,Makeup Explorer,Platinum,Normal,Fragrance,33,23,1506.34,145,Marketplace,Yes,True
+SYN-0021,Zara,Young,synthetic0021@example.com,Europe,France,Skincare Regular,Gold,Dry,Sun Care,2,12,780.45,175,Marketplace,Yes,True
+SYN-0022,Omar,Chen,synthetic0022@example.com,Europe,Italy,Value Shopper,Bronze,Sensitive,Skincare,61,4,130.0,188,Social Media,Yes,True
+SYN-0023,Noah,Brooks,synthetic0023@example.com,Asia Pacific,Japan,Beauty Enthusiast,Bronze,Combination,Skincare,12,1,52.72,304,Mobile App,No,True
+SYN-0024,Iris,Stone,synthetic0024@example.com,Europe,Spain,Makeup Explorer,Gold,Oily,Makeup,65,25,734.75,118,Mobile App,No,True
+SYN-0025,Omar,Young,synthetic0025@example.com,North America,Mexico,Premium Seeker,Bronze,Combination,Skincare,49,3,44.35,54,Social Media,No,True
+SYN-0026,Elena,Flores,synthetic0026@example.com,Europe,United Kingdom,Skincare Regular,Silver,Dry,Skincare,35,22,600.69,132,Retail Store,No,True
+SYN-0027,Jade,Singh,synthetic0027@example.com,Latin America,Argentina,Skincare Regular,Bronze,Dry,Skincare,20,14,257.51,263,Brand Website,Yes,True
+SYN-0028,Noah,Brooks,synthetic0028@example.com,Latin America,Peru,Beauty Enthusiast,Platinum,Oily,Fragrance,54,31,2208.67,15,Retail Store,Yes,True
+SYN-0029,Noah,Morgan,synthetic0029@example.com,Asia Pacific,Australia,Beauty Enthusiast,Silver,Sensitive,Sun Care,30,9,452.52,303,Retail Store,Yes,True
+SYN-0030,Theo,Young,synthetic0030@example.com,Asia Pacific,South Korea,Beauty Enthusiast,Platinum,Combination,Makeup,42,28,1633.89,207,Marketplace,No,True
+SYN-0031,Jade,Stone,synthetic0031@example.com,Asia Pacific,Australia,Makeup Explorer,Platinum,Combination,Fragrance,68,29,2746.92,245,Mobile App,Yes,True
+SYN-0032,Theo,Bennett,synthetic0032@example.com,Europe,France,Value Shopper,Bronze,Dry,Skincare,18,14,221.7,203,Retail Store,Yes,True
+SYN-0033,Jade,Martin,synthetic0033@example.com,North America,Canada,Skincare Regular,Bronze,Combination,Makeup,53,3,47.98,118,Retail Store,Yes,True
+SYN-0034,Maya,Diaz,synthetic0034@example.com,Latin America,Peru,Skincare Regular,Platinum,Normal,Haircare,31,21,1350.87,280,Marketplace,No,True
+SYN-0035,Jade,Bennett,synthetic0035@example.com,Latin America,Argentina,Skincare Regular,Bronze,Dry,Skincare,67,11,233.24,335,Retail Store,No,True
+SYN-0036,Eli,Blake,synthetic0036@example.com,Asia Pacific,Singapore,Premium Seeker,Platinum,Sensitive,Sun Care,69,25,1445.89,175,Mobile App,No,True
+SYN-0037,Mila,Singh,synthetic0037@example.com,Middle East & Africa,United Arab Emirates,Beauty Enthusiast,Platinum,Combination,Haircare,18,15,1528.79,3,Marketplace,No,True
+SYN-0038,Clara,Morgan,synthetic0038@example.com,Middle East & Africa,South Africa,Makeup Explorer,Silver,Oily,Skincare,26,31,651.46,152,Brand Website,No,True
+SYN-0039,Kai,Khan,synthetic0039@example.com,North America,Mexico,Value Shopper,Platinum,Oily,Sun Care,59,16,1392.7,81,Retail Store,Yes,True
+SYN-0040,Avery,Roy,synthetic0040@example.com,Middle East & Africa,South Africa,Premium Seeker,Gold,Normal,Makeup,49,24,1096.3,260,Retail Store,No,True
+SYN-0041,Jade,Bennett,synthetic0041@example.com,Asia Pacific,Australia,Value Shopper,Bronze,Oily,Makeup,31,1,26.47,153,Brand Website,Yes,True
+SYN-0042,Clara,Kim,synthetic0042@example.com,Asia Pacific,India,Value Shopper,Platinum,Oily,Fragrance,24,28,2085.85,178,Brand Website,No,True
+SYN-0043,Noah,Stone,synthetic0043@example.com,Latin America,Colombia,Beauty Enthusiast,Platinum,Sensitive,Haircare,36,33,1333.67,41,Brand Website,Yes,True
+SYN-0044,Theo,Blake,synthetic0044@example.com,Europe,France,Skincare Regular,Platinum,Oily,Makeup,38,22,1784.92,106,Retail Store,No,True
+SYN-0045,Lena,Flores,synthetic0045@example.com,Asia Pacific,Singapore,Premium Seeker,Gold,Oily,Sun Care,27,32,1186.39,268,Mobile App,No,True
+SYN-0046,Jade,Diaz,synthetic0046@example.com,Europe,United Kingdom,Skincare Regular,Bronze,Oily,Haircare,28,9,226.03,136,Brand Website,Yes,True
+SYN-0047,Maya,Singh,synthetic0047@example.com,Latin America,Chile,Skincare Regular,Platinum,Dry,Sun Care,64,29,1970.41,312,Retail Store,Yes,True
+SYN-0048,Omar,Young,synthetic0048@example.com,Europe,United Kingdom,Value Shopper,Platinum,Combination,Skincare,5,22,1480.14,362,Mobile App,No,True
+SYN-0049,Leo,Reed,synthetic0049@example.com,Middle East & Africa,United Arab Emirates,Skincare Regular,Silver,Normal,Makeup,59,15,498.62,320,Mobile App,No,True
+SYN-0050,Jade,Brooks,synthetic0050@example.com,Asia Pacific,Australia,Skincare Regular,Silver,Oily,Haircare,11,16,321.35,329,Retail Store,Yes,True
+SYN-0051,Kai,Martin,synthetic0051@example.com,Latin America,Chile,Premium Seeker,Silver,Normal,Haircare,19,19,375.37,19,Mobile App,Yes,True
+SYN-0052,Leo,Roy,synthetic0052@example.com,Latin America,Chile,Value Shopper,Bronze,Combination,Sun Care,70,5,165.25,5,Marketplace,Yes,True
+SYN-0053,Amara,Flores,synthetic0053@example.com,Europe,United Kingdom,Beauty Enthusiast,Bronze,Dry,Fragrance,31,8,142.33,191,Mobile App,No,True
+SYN-0054,Amara,Stone,synthetic0054@example.com,Asia Pacific,Japan,Skincare Regular,Gold,Oily,Makeup,20,29,923.59,130,Retail Store,Yes,True
+SYN-0055,Nora,Reed,synthetic0055@example.com,Asia Pacific,Singapore,Premium Seeker,Gold,Combination,Haircare,14,25,774.09,54,Mobile App,No,True
+SYN-0056,Amara,Stone,synthetic0056@example.com,North America,Mexico,Premium Seeker,Silver,Oily,Haircare,59,10,379.66,293,Marketplace,Yes,True
+SYN-0057,Noah,Brooks,synthetic0057@example.com,Europe,Spain,Skincare Regular,Bronze,Dry,Makeup,58,16,252.01,61,Brand Website,Yes,True
+SYN-0058,Omar,Singh,synthetic0058@example.com,Asia Pacific,Australia,Skincare Regular,Gold,Normal,Skincare,68,30,819.31,293,Brand Website,Yes,True
+SYN-0059,Leo,Young,synthetic0059@example.com,North America,Mexico,Premium Seeker,Gold,Dry,Makeup,21,27,907.56,289,Mobile App,No,True
+SYN-0060,Eli,Bennett,synthetic0060@example.com,Europe,Italy,Skincare Regular,Platinum,Combination,Skincare,21,20,1727.17,130,Marketplace,Yes,True
+SYN-0061,Finn,Roy,synthetic0061@example.com,Asia Pacific,India,Premium Seeker,Bronze,Combination,Fragrance,57,1,104.85,178,Retail Store,Yes,True
+SYN-0062,Theo,Reed,synthetic0062@example.com,Middle East & Africa,South Africa,Skincare Regular,Bronze,Normal,Sun Care,15,5,226.31,230,Mobile App,Yes,True
+SYN-0063,Eli,Khan,synthetic0063@example.com,Asia Pacific,Singapore,Skincare Regular,Silver,Dry,Sun Care,56,23,389.36,233,Mobile App,No,True
+SYN-0064,Eli,Stone,synthetic0064@example.com,Asia Pacific,Australia,Value Shopper,Gold,Oily,Sun Care,39,18,1012.88,297,Retail Store,No,True
+SYN-0065,Elena,Khan,synthetic0065@example.com,Europe,Italy,Premium Seeker,Bronze,Dry,Skincare,48,16,260.33,218,Marketplace,Yes,True
+SYN-0066,Theo,Reed,synthetic0066@example.com,Europe,Spain,Beauty Enthusiast,Silver,Combination,Skincare,66,23,543.45,148,Retail Store,Yes,True
+SYN-0067,Clara,Blake,synthetic0067@example.com,Latin America,Colombia,Skincare Regular,Gold,Combination,Skincare,29,32,939.73,324,Brand Website,Yes,True
+SYN-0068,Elena,Flores,synthetic0068@example.com,Asia Pacific,Japan,Skincare Regular,Silver,Normal,Makeup,19,22,487.59,248,Retail Store,No,True
+SYN-0069,Finn,Stone,synthetic0069@example.com,North America,Canada,Makeup Explorer,Gold,Combination,Haircare,25,21,729.56,141,Social Media,No,True
+SYN-0070,Leo,Reed,synthetic0070@example.com,North America,Canada,Beauty Enthusiast,Silver,Combination,Haircare,7,28,611.41,279,Social Media,No,True
+SYN-0071,Eli,Park,synthetic0071@example.com,Middle East & Africa,Saudi Arabia,Makeup Explorer,Silver,Dry,Haircare,27,32,567.38,354,Social Media,No,True
+SYN-0072,Finn,Green,synthetic0072@example.com,Asia Pacific,Japan,Beauty Enthusiast,Silver,Sensitive,Skincare,21,23,602.95,239,Mobile App,Yes,True
+SYN-0073,Elena,Patel,synthetic0073@example.com,Europe,United Kingdom,Premium Seeker,Silver,Oily,Skincare,42,16,361.97,318,Mobile App,Yes,True
+SYN-0074,Leo,Brooks,synthetic0074@example.com,Europe,France,Value Shopper,Silver,Normal,Sun Care,9,10,353.72,119,Retail Store,Yes,True
+SYN-0075,Iris,Blake,synthetic0075@example.com,Latin America,Peru,Premium Seeker,Bronze,Combination,Sun Care,36,3,248.04,177,Marketplace,Yes,True
+SYN-0076,Jade,Stone,synthetic0076@example.com,Latin America,Peru,Skincare Regular,Bronze,Combination,Skincare,10,5,96.46,283,Social Media,Yes,True
+SYN-0077,Theo,Kim,synthetic0077@example.com,Middle East & Africa,South Africa,Value Shopper,Platinum,Normal,Haircare,42,22,2325.27,92,Brand Website,Yes,True
+SYN-0078,Zara,Park,synthetic0078@example.com,North America,Canada,Beauty Enthusiast,Bronze,Combination,Haircare,18,3,51.85,346,Brand Website,No,True
+SYN-0079,Arun,Brooks,synthetic0079@example.com,Europe,Italy,Premium Seeker,Silver,Dry,Fragrance,51,26,524.5,312,Marketplace,Yes,True
+SYN-0080,Zara,Diaz,synthetic0080@example.com,Middle East & Africa,Morocco,Makeup Explorer,Silver,Dry,Fragrance,59,9,379.58,288,Marketplace,No,True
+SYN-0081,Nora,West,synthetic0081@example.com,Europe,France,Makeup Explorer,Silver,Oily,Skincare,34,22,519.43,274,Marketplace,Yes,True
+SYN-0082,Lena,Harris,synthetic0082@example.com,North America,Canada,Beauty Enthusiast,Platinum,Dry,Skincare,68,22,1550.94,326,Marketplace,Yes,True
+SYN-0083,Avery,Green,synthetic0083@example.com,North America,Mexico,Makeup Explorer,Gold,Combination,Fragrance,30,14,714.44,214,Brand Website,Yes,True
+SYN-0084,Clara,West,synthetic0084@example.com,Europe,Italy,Beauty Enthusiast,Platinum,Sensitive,Sun Care,63,25,1589.08,17,Brand Website,No,True
+SYN-0085,Arun,Chen,synthetic0085@example.com,Europe,Germany,Premium Seeker,Silver,Sensitive,Makeup,32,11,681.47,278,Social Media,No,True
+SYN-0086,Sofia,Diaz,synthetic0086@example.com,Europe,Italy,Makeup Explorer,Bronze,Normal,Sun Care,52,7,270.07,289,Mobile App,Yes,True
+SYN-0087,Amara,Khan,synthetic0087@example.com,Latin America,Brazil,Skincare Regular,Platinum,Normal,Fragrance,30,25,1459.22,144,Mobile App,Yes,True
+SYN-0088,Mila,Brooks,synthetic0088@example.com,Latin America,Colombia,Skincare Regular,Platinum,Normal,Makeup,48,34,2328.8,47,Marketplace,No,True
+SYN-0089,Noah,Flores,synthetic0089@example.com,Europe,France,Premium Seeker,Platinum,Oily,Skincare,40,36,1555.98,36,Retail Store,No,True
+SYN-0090,Iris,Patel,synthetic0090@example.com,North America,Mexico,Beauty Enthusiast,Bronze,Normal,Skincare,72,2,33.57,342,Mobile App,No,True
+SYN-0091,Elena,Stone,synthetic0091@example.com,Asia Pacific,Singapore,Premium Seeker,Platinum,Dry,Haircare,13,36,2766.8,362,Social Media,No,True
+SYN-0092,Mila,Brooks,synthetic0092@example.com,Asia Pacific,Australia,Skincare Regular,Bronze,Dry,Fragrance,12,5,88.49,144,Mobile App,No,True
+SYN-0093,Jade,Harris,synthetic0093@example.com,Latin America,Colombia,Value Shopper,Gold,Oily,Makeup,15,36,779.81,19,Brand Website,Yes,True
+SYN-0094,Sofia,Brooks,synthetic0094@example.com,North America,Mexico,Premium Seeker,Platinum,Oily,Sun Care,17,25,1543.87,184,Mobile App,Yes,True
+SYN-0095,Sofia,Chen,synthetic0095@example.com,Asia Pacific,Singapore,Value Shopper,Silver,Oily,Fragrance,23,9,463.18,241,Social Media,Yes,True
+SYN-0096,Avery,West,synthetic0096@example.com,Latin America,Peru,Skincare Regular,Platinum,Sensitive,Fragrance,51,35,3237.76,338,Marketplace,No,True
+SYN-0097,Omar,Patel,synthetic0097@example.com,Latin America,Brazil,Value Shopper,Silver,Normal,Haircare,16,32,636.88,349,Social Media,Yes,True
+SYN-0098,Mila,Flores,synthetic0098@example.com,Middle East & Africa,South Africa,Value Shopper,Bronze,Sensitive,Fragrance,41,3,43.54,143,Social Media,No,True
+SYN-0099,Eli,Park,synthetic0099@example.com,North America,Canada,Value Shopper,Bronze,Normal,Haircare,13,4,66.59,302,Retail Store,No,True
+SYN-0100,Nora,Blake,synthetic0100@example.com,Europe,Spain,Makeup Explorer,Platinum,Oily,Haircare,22,26,1575.54,121,Retail Store,No,True
